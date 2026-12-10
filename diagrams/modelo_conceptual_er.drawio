@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net" modified="2026-11-30T11:35:00.000Z" agent="Draw.io" version="21.0.0" type="device">
+  <diagram id="ER_Movies_BD05" name="Modelo Conceptual E/R (BD-05)">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PELICULA" value="PELICULA&#xa;----------------&#xa;PK id&#xa;   imdb_id&#xa;   title&#xa;   original_title&#xa;   original_language&#xa;   release_date&#xa;   runtime&#xa;   budget&#xa;   revenue&#xa;   popularity&#xa;   vote_average&#xa;   vote_count&#xa;   status&#xa;   adult&#xa;   video&#xa;   homepage&#xa;   poster_path&#xa;   tagline&#xa;   overview" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="620" y="340" width="240" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="COLECCION" value="COLECCION&#xa;----------------&#xa;PK id_coleccion&#xa;   nombre&#xa;   poster_path&#xa;   backdrop_path" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="120" y="100" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="GENERO" value="GENERO&#xa;----------------&#xa;PK id_genero&#xa;   nombre" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="120" y="270" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="COMPANIA" value="COMPANIA_PRODUCTORA&#xa;----------------&#xa;PK id_compania&#xa;   nombre" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="120" y="420" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="PAIS" value="PAIS_PRODUCCION&#xa;----------------&#xa;PK iso_3166_1&#xa;   nombre" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="120" y="570" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="IDIOMA" value="IDIOMA_HABLADO&#xa;----------------&#xa;PK iso_639_1&#xa;   nombre" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="120" y="720" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="KEYWORD" value="PALABRA_CLAVE&#xa;----------------&#xa;PK id_keyword&#xa;   nombre" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="1140" y="100" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="PERSONA" value="PERSONA&#xa;----------------&#xa;PK id_persona&#xa;   nombre&#xa;   genero&#xa;   profile_path" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="1140" y="340" width="220" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="USUARIO" value="USUARIO_CALIFICADOR&#xa;----------------&#xa;PK user_id" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="1140" y="660" width="220" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
